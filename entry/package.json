@@ -4,13 +4,13 @@
   "description": "Markdown component toolkit for Vue ecosystem.",
   "author": "EralChen",
   "license": "MIT",
-  "homepage": "https://eralchen.github.io/vunk-markdown/",
+  "homepage": "https://geosophon.github.io/vunk-markdown/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/EralChen/vunk-markdown.git"
+    "url": "git+https://github.com/Geosophon/vunk-markdown.git"
   },
   "bugs": {
-    "url": "https://github.com/EralChen/vunk-markdown/issues"
+    "url": "https://github.com/Geosophon/vunk-markdown/issues"
   },
   "keywords": [
     "vue",
